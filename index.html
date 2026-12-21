@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devansh Pandey</title>
+  <meta name="description" content="Devansh Pandey - Second-year B.Tech CSE (AI) student at MPEC Kanpur working across operations, communication, full-stack development, and cloud fundamentals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Thin scroll progress bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#top" class="wordmark">Devansh Pandey</a>
+        <span class="active-crumb" id="activeCrumb" aria-hidden="true"></span>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle theme">Dark</button>
+        <a href="resume.pdf" target="_blank" rel="noopener" class="header-cv">Resume</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <button type="button" class="drawer-close" id="mobileClose" aria-label="Close menu">Close</button>
+      <nav class="mobile-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="hero">
+      <!-- Tasteful architectural rotating dial SVG (responds to scroll + cursor) -->
+      <svg class="hero-emblem" id="heroEmblem" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+        <circle cx="210" cy="210" r="196" stroke="currentColor" stroke-width="0.7" stroke-dasharray="3 7" opacity="0.55" />
+        <g class="emblem-ring-outer">
+          <circle cx="210" cy="210" r="160" stroke="currentColor" stroke-width="0.8" opacity="0.45" />
+          <line x1="210" y1="34" x2="210" y2="54" stroke="currentColor" stroke-width="1" />
+          <line x1="210" y1="366" x2="210" y2="386" stroke="currentColor" stroke-width="1" />
+          <line x1="34" y1="210" x2="54" y2="210" stroke="currentColor" stroke-width="1" />
+          <line x1="366" y1="210" x2="386" y2="210" stroke="currentColor" stroke-width="1" />
+          <circle cx="210" cy="50" r="3" fill="var(--accent)" />
+        </g>
+        <g class="emblem-ring-inner">
+          <circle cx="210" cy="210" r="112" stroke="currentColor" stroke-width="0.7" stroke-dasharray="46 14 8 14" opacity="0.65" />
+          <circle cx="322" cy="210" r="2.6" fill="var(--ink)" opacity="0.55" />
+        </g>
+        <line x1="150" y1="210" x2="270" y2="210" stroke="currentColor" stroke-width="0.5" opacity="0.35" />
+        <line x1="210" y1="150" x2="210" y2="270" stroke="currentColor" stroke-width="0.5" opacity="0.35" />
+        <circle cx="210" cy="210" r="4" stroke="var(--accent)" stroke-width="1.2" />
+      </svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-main" data-parallax="0.06">
+            <p class="hero-kicker enter" style="--d: 0.05s">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              Kanpur, Uttar Pradesh &nbsp;/&nbsp; B.Tech CSE (Artificial Intelligence)
+            </p>
+
+            <div class="hero-title-row">
+              <h1 class="hero-name" id="heroName">
+                <span class="mask"><span class="mask-up name-first" style="--d: 0.08s">Devansh</span></span>
+                <span class="mask mask-last">
+                  <span class="mask-up name-last" style="--d: 0.18s">
+                    <span class="name-last-text">Pandey</span><span class="name-dot" aria-hidden="true">.</span>
+                  </span>
+                  <svg class="name-flourish" viewBox="0 0 280 18" fill="none" aria-hidden="true">
+                    <path class="flourish-path" d="M3 12 C56 3, 148 16, 276 6" stroke="url(#sigGrad)" stroke-width="2.4" stroke-linecap="round" />
+                    <path class="flourish-echo" d="M46 15 C112 10, 186 15, 250 11" stroke="var(--gold-accent)" stroke-width="0.9" stroke-linecap="round" opacity="0.65" />
+                    <defs>
+                      <linearGradient id="sigGrad" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="var(--accent)" />
+                        <stop offset="68%" stop-color="var(--gold-accent)" />
+                        <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.2" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </span>
+              </h1>
+
+              <!-- Slot where the floating 3D page guide docks at the top of the page -->
+              <div class="hero-guide-slot" id="guideSlot" aria-hidden="true"></div>
+            </div>
+
+            <!-- Kinetic editorial specialty line -->
+            <div class="hero-role enter" style="--d: 0.3s">
+              <span class="role-static">Working across</span>
+              <span class="role-window" aria-live="polite">
+                <span class="role-word is-active">operations &amp; outreach</span>
+                <span class="role-word">full-stack microservices</span>
+                <span class="role-word">cloud &amp; containers</span>
+                <span class="role-word">writing &amp; public speaking</span>
+              </span>
+            </div>
+
+            <p class="hero-lead enter" style="--d: 0.38s">
+              Second-year computer science student with a year of practical experience in executive assistance, brand communication, and outreach, alongside project work in containerized web architecture and civic technology.
+            </p>
+
+            <div class="hero-actions enter" style="--d: 0.46s">
+              <a href="resume.pdf" target="_blank" rel="noopener" class="btn-wipe">
+                <span>Download Resume</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 2.5v7.5M4.75 7.25L8 10.5l3.25-3.25M3 13h10" />
+                </svg>
+              </a>
+              <a href="#projects" class="link-arrow">Selected projects <span aria-hidden="true">&rarr;</span></a>
+              <button type="button" class="link-plain" id="copyEmailBtn">Copy email</button>
+            </div>
+          </div>
+
+          <aside class="hero-facts enter" style="--d: 0.34s" data-parallax="-0.03" aria-label="Profile overview">
+            <dl class="facts-list">
+              <div>
+                <dt>Institution</dt>
+                <dd>Maharana Pratap Engineering College, Kanpur</dd>
+              </div>
+              <div>
+                <dt>Program</dt>
+                <dd>B.Tech CSE (AI), 2025 to 2029<br />CGPA <strong class="stat-num" data-count="7.45" data-decimals="2">7.45</strong> / 10 (Year 1)</dd>
+              </div>
+              <div>
+                <dt>Published</dt>
+                <dd><strong class="stat-num" data-count="4" data-decimals="0">4</strong> poetry anthologies &middot; <span class="mono-subtle">@anteros_pen</span></dd>
+              </div>
+              <div>
+                <dt>Availability</dt>
+                <dd>Open to internships, remote or on-site</dd>
+              </div>
+              <div>
+                <dt>Profiles</dt>
+                <dd class="fact-links">
+                  <a href="https://www.linkedin.com/in/devanshpandey01" target="_blank" rel="noopener">LinkedIn</a>
+                  <a href="https://github.com/devanshpandeyofficial6-bit" target="_blank" rel="noopener">GitHub</a>
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <hr class="rule rule-draw" />
+      </div>
+    </section>
+
+    <!-- ══ TASTE EDITORIAL RIBBON (scroll-velocity reactive) ══ -->
+    <div class="kinetic-ribbon" aria-hidden="true">
+      <div class="ribbon-track" id="ribbonTrack">
+        <div class="ribbon-set">
+          <span>Operations &amp; Executive Assistance</span><b>&diams;</b>
+          <span>Fluent English Communication</span><b>&diams;</b>
+          <span>Microservices Architecture</span><b>&diams;</b>
+          <span>Docker &amp; Kubernetes</span><b>&diams;</b>
+          <span>AWS S3</span><b>&diams;</b>
+          <span>Published Poet &middot; 4 Anthologies</span><b>&diams;</b>
+          <span>DSA in Java, Python &amp; C++</span><b>&diams;</b>
+          <span>Public Speaking</span><b>&diams;</b>
+        </div>
+        <div class="ribbon-set">
+          <span>Operations &amp; Executive Assistance</span><b>&diams;</b>
+          <span>Fluent English Communication</span><b>&diams;</b>
+          <span>Microservices Architecture</span><b>&diams;</b>
+          <span>Docker &amp; Kubernetes</span><b>&diams;</b>
+          <span>AWS S3</span><b>&diams;</b>
+          <span>Published Poet &middot; 4 Anthologies</span><b>&diams;</b>
+          <span>DSA in Java, Python &amp; C++</span><b>&diams;</b>
+          <span>Public Speaking</span><b>&diams;</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ ABOUT ══ -->
+    <section class="band" id="about">
+      <div class="container band-grid">
+        <div class="band-label reveal">
+          <h2>About</h2>
+        </div>
+
+        <div class="band-content">
+          <div class="prose">
+            <p class="prose-lead scroll-ink" id="scrollInkLead">
+              My strongest skill is clear, composed English communication paired with dependable follow-through.
+            </p>
+            <p class="reveal" style="--i: 1">
+              Over the past year, I worked as a Personal Assistant for a social media creator, coordinating branding initiatives, collaborator outreach, and campaigns for a mental wellness account. On campus, I contribute to student-club operations through Abhyudaya Club and helped coordinate the HCLTech Campus Talk.
+            </p>
+            <p class="reveal" style="--i: 2">
+              Alongside this, I study Artificial Intelligence and actively practice Data Structures and Algorithms in Java, Python, and C++. I completed IBM&rsquo;s Cloud Computing virtual internship and contributed to two substantial engineering projects: a containerized microservices marketplace and a civic issue reporting platform.
+            </p>
+            <p class="reveal" style="--i: 3">
+              Outside coursework, I write poetry published across four anthologies and enjoy public speaking, business pitching, and consumer psychology.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ EXPERIENCE ══ -->
+    <section class="band" id="experience">
+      <div class="container">
+        <hr class="rule rule-draw" />
+        <div class="band-grid band-spaced">
+          <div class="band-label reveal">
+            <h2>Experience</h2>
+            <div class="filter-tabs" role="tablist" aria-label="Filter experience">
+              <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="filter-tab" data-filter="ops" role="tab" aria-selected="false">Operations</button>
+              <button type="button" class="filter-tab" data-filter="tech" role="tab" aria-selected="false">Technical</button>
+              <span class="filter-underline" id="filterUnderline" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="band-content">
+            <div class="entries" id="expEntries">
+              <article class="entry reveal" data-cat="ops">
+                <div class="entry-date">Apr 2025 to Apr 2026<br /><span>Remote</span></div>
+                <div class="entry-body">
+                  <h3>Personal Assistant</h3>
+                  <p class="entry-org">Prince Kravitz (@princekraviitz6)</p>
+                  <ul class="clean-list">
+                    <li>Coordinated branding initiatives, collaborator outreach, and campaigns for a mental wellness awareness account (@his_safespace).</li>
+                    <li>Managed written and verbal English communication and timely follow-ups with collaborators and external contacts.</li>
+                    <li>Handled day-to-day operational coordination with reliability and consistent attention to brand tone.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="entry reveal" data-cat="tech">
+                <div class="entry-date">Jun to Aug 2026<br /><span>Virtual</span></div>
+                <div class="entry-body">
+                  <h3>Virtual Intern, Cloud Computing</h3>
+                  <p class="entry-org">IBM Developer Skills Network</p>
+                  <ul class="clean-list">
+                    <li>Completed IBM&rsquo;s Cloud Computing virtual internship program and earned an official IBM-issued certificate.</li>
+                    <li>Built foundational cloud knowledge alongside hands-on project usage of AWS S3, Docker, and Kubernetes.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="entry reveal" data-cat="ops">
+                <div class="entry-date">Student Club<br /><span>MPEC Kanpur</span></div>
+                <div class="entry-body">
+                  <h3>Operations Executive</h3>
+                  <p class="entry-org">Abhyudaya Club, Maharana Pratap Engineering College</p>
+                  <ul class="clean-list">
+                    <li>Support operational coordination, planning, and execution of student-club activities.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="entry reveal" data-cat="ops">
+                <div class="entry-date">Campus Event<br /><span>MPEC Kanpur</span></div>
+                <div class="entry-body">
+                  <h3>Student Coordinator</h3>
+                  <p class="entry-org">HCLTech Campus Talk</p>
+                  <ul class="clean-list">
+                    <li>Coordinated on-campus, student-side support and logistics for the event.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PROJECTS WITH LIVE ANIMATED SVG MOTION GRAPHICS ══ -->
+    <section class="band" id="projects">
+      <div class="container">
+        <hr class="rule rule-draw" />
+        <div class="band-grid band-spaced">
+          <div class="band-label reveal">
+            <h2>Selected Projects</h2>
+            <p class="label-note">Hover a reel for 3D tilt, switch scenes manually, or open the full case study.</p>
+          </div>
+
+          <div class="band-content">
+            <!-- Project 01: Mol Bhaav -->
+            <article class="proj-row reveal">
+              <div class="proj-index" data-parallax="0.012">01</div>
+              <div class="proj-main">
+                <div class="proj-top">
+                  <div>
+                    <h3>Mol Bhaav</h3>
+                    <p class="proj-subtitle">Classifieds marketplace with in-chat bargaining</p>
+                  </div>
+                  <span class="proj-meta">Formerly TAGG &amp; Mercato</span>
+                </div>
+
+                <!-- 3D Interactive Storyboard Reel: Mol Bhaav -->
+                <div class="reel-stage" data-reel="molbhaav">
+                  <div class="reel-viewport" data-tilt-stage>
+                    <div class="reel-3d-inner">
+                      <!-- Scene 1: Seller Lists Item -->
+                      <div class="reel-scene is-active" data-scene="0">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Seller lists a bicycle for 5000 rupees">
+                          <!-- Perspective floor -->
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Seller character (left) -->
+                          <g class="char char-seller" transform="translate(148, 86)">
+                            <circle cx="0" cy="0" r="17" fill="#e5b899" />
+                            <path d="M-16,-4 C-14,-21 15,-21 17,-4 C11,-11 -9,-11 -16,-4 Z" fill="#1e2430" />
+                            <circle cx="-5" cy="1" r="1.8" fill="#151412" />
+                            <circle cx="6" cy="1" r="1.8" fill="#151412" />
+                            <path d="M-4,8 Q1,12 6,8" stroke="#151412" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                            <!-- Navy jacket torso -->
+                            <path d="M-24,22 Q0,16 24,22 L28,84 H-28 Z" fill="#1b3b6f" />
+                            <path d="M-7,22 L0,40 L7,22" fill="#faf9f6" />
+                            <!-- Waving arm -->
+                            <path class="arm-wave" d="M22,30 L52,18" stroke="#1b3b6f" stroke-width="11" stroke-linecap="round" />
+                            <circle class="arm-wave-hand" cx="55" cy="17" r="6" fill="#e5b899" />
+                            <path d="M-22,30 L-36,68" stroke="#1b3b6f" stroke-width="11" stroke-linecap="round" />
+                            <!-- Legs -->
+                            <rect x="-18" y="84" width="13" height="44" rx="5" fill="#2d3138" />
+                            <rect x="5" y="84" width="13" height="44" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Floating Listing Card (3D feel) -->
+                          <g class="float-card card-pop" transform="translate(278, 42)">
+                            <rect x="10" y="10" width="234" height="154" rx="8" fill="rgba(21,20,18,0.09)" />
+                            <rect x="0" y="0" width="234" height="154" rx="8" fill="#ffffff" stroke="#c4beb0" stroke-width="1.2" />
+                            <rect x="14" y="14" width="206" height="74" rx="5" fill="#f2efe9" />
+                            <!-- Minimal bicycle illustration -->
+                            <circle cx="80" cy="64" r="16" stroke="#1b3b6f" stroke-width="2.5" fill="none" />
+                            <circle cx="154" cy="64" r="16" stroke="#1b3b6f" stroke-width="2.5" fill="none" />
+                            <path d="M80,64 L108,42 H142 L154,64 M108,42 L116,64 H80 M142,42 L147,30 H158" stroke="#b44c2f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                            <text x="16" y="110" class="r-title">City Commuter Bike</text>
+                            <text x="16" y="132" class="r-price">&#8377;5,000</text>
+                            <rect x="136" y="114" width="84" height="24" rx="12" fill="#1b3b6f" />
+                            <text x="178" y="130" text-anchor="middle" class="r-pill">LISTED</text>
+                          </g>
+                          <!-- Upload S3 sparkle chip -->
+                          <g class="chip-float" transform="translate(460, 22)">
+                            <rect x="0" y="0" width="96" height="24" rx="12" fill="#1b3b6f" />
+                            <text x="48" y="15.5" text-anchor="middle" class="r-pill">AWS S3 Upload</text>
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>01 / List</strong> &mdash; Seller uploads photos streamed to AWS S3 and posts a listing at &#8377;5,000.</div>
+                      </div>
+
+                      <!-- Scene 2: Buyer & Seller Bargain in Chat -->
+                      <div class="reel-scene" data-scene="1">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Buyer and seller bargaining price inside chat">
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Seller (left) -->
+                          <g class="char char-bob-a" transform="translate(106, 90)">
+                            <circle cx="0" cy="0" r="16" fill="#e5b899" />
+                            <path d="M-15,-4 C-13,-20 14,-20 16,-4 C10,-10 -8,-10 -15,-4 Z" fill="#1e2430" />
+                            <circle cx="-4" cy="1" r="1.7" fill="#151412" /><circle cx="6" cy="1" r="1.7" fill="#151412" />
+                            <path d="M-3,8 Q2,11 6,8" stroke="#151412" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#1b3b6f" />
+                            <path d="M20,28 L44,44" stroke="#1b3b6f" stroke-width="10" stroke-linecap="round" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Buyer (right) -->
+                          <g class="char char-bob-b" transform="translate(534, 90)">
+                            <circle cx="0" cy="0" r="16" fill="#d4a07a" />
+                            <path d="M-16,-2 C-16,-22 16,-22 16,-2 C12,-11 -12,-11 -16,-2 Z" fill="#2d1e17" />
+                            <circle cx="-6" cy="1" r="1.7" fill="#151412" /><circle cx="4" cy="1" r="1.7" fill="#151412" />
+                            <path d="M-6,8 Q-1,12 4,8" stroke="#151412" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#b44c2f" />
+                            <path d="M-20,28 L-44,44" stroke="#b44c2f" stroke-width="10" stroke-linecap="round" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Center 3D Chat Phone -->
+                          <g transform="translate(206, 26)">
+                            <rect x="8" y="8" width="228" height="178" rx="14" fill="rgba(21,20,18,0.1)" />
+                            <rect x="0" y="0" width="228" height="178" rx="14" fill="#ffffff" stroke="#c4beb0" stroke-width="1.2" />
+                            <rect x="0" y="0" width="228" height="30" rx="14" fill="#1b3b6f" />
+                            <rect x="0" y="16" width="228" height="14" fill="#1b3b6f" />
+                            <text x="114" y="19" text-anchor="middle" class="r-pill">IN-CHAT BARGAIN &middot; MONGODB</text>
+                            <!-- Bubble 1 (Buyer offer) -->
+                            <g class="bubble b1">
+                              <rect x="74" y="42" width="138" height="30" rx="10" fill="#f7e8e3" stroke="#b44c2f" stroke-width="0.9" />
+                              <text x="143" y="61" text-anchor="middle" class="r-chat-b">Offer &#8377;3,800?</text>
+                            </g>
+                            <!-- Bubble 2 (Seller counter) -->
+                            <g class="bubble b2">
+                              <rect x="16" y="82" width="142" height="30" rx="10" fill="#e8eef7" stroke="#1b3b6f" stroke-width="0.9" />
+                              <text x="87" y="101" text-anchor="middle" class="r-chat-s">Meet at &#8377;4,200?</text>
+                            </g>
+                            <!-- Bubble 3 (Deal locked) -->
+                            <g class="bubble b3">
+                              <rect x="46" y="124" width="166" height="34" rx="10" fill="#1b3b6f" />
+                              <text x="129" y="145" text-anchor="middle" class="r-pill">&#10003; Deal Agreed: &#8377;4,200</text>
+                            </g>
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>02 / Bargain</strong> &mdash; Real-time negotiation inside the isolated MongoDB chat service locks an offer at &#8377;4,200.</div>
+                      </div>
+
+                      <!-- Scene 3: Agreed Price Checkout -->
+                      <div class="reel-scene" data-scene="2">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Checkout charges agreed price of 4200 rupees via Stripe">
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Happy Buyer & Seller jumping -->
+                          <g class="char char-jump-a" transform="translate(120, 86)">
+                            <circle cx="0" cy="0" r="16" fill="#e5b899" />
+                            <path d="M-15,-4 C-13,-20 14,-20 16,-4 C10,-10 -8,-10 -15,-4 Z" fill="#1e2430" />
+                            <circle cx="-4" cy="1" r="1.7" fill="#151412" /><circle cx="6" cy="1" r="1.7" fill="#151412" />
+                            <path d="M-5,7 Q1,13 7,7" stroke="#151412" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#1b3b6f" />
+                            <path d="M22,26 L44,2" stroke="#1b3b6f" stroke-width="10" stroke-linecap="round" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <g class="char char-jump-b" transform="translate(520, 86)">
+                            <circle cx="0" cy="0" r="16" fill="#d4a07a" />
+                            <path d="M-16,-2 C-16,-22 16,-22 16,-2 C12,-11 -12,-11 -16,-2 Z" fill="#2d1e17" />
+                            <circle cx="-6" cy="1" r="1.7" fill="#151412" /><circle cx="4" cy="1" r="1.7" fill="#151412" />
+                            <path d="M-6,7 Q-1,13 5,7" stroke="#151412" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#b44c2f" />
+                            <path d="M-22,26 L-44,2" stroke="#b44c2f" stroke-width="10" stroke-linecap="round" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Stripe Checkout Receipt Card -->
+                          <g class="float-card" transform="translate(195, 34)">
+                            <rect x="10" y="10" width="250" height="162" rx="10" fill="rgba(21,20,18,0.1)" />
+                            <rect x="0" y="0" width="250" height="162" rx="10" fill="#ffffff" stroke="#1b3b6f" stroke-width="1.4" />
+                            <text x="20" y="30" class="r-eyebrow">STRIPE CHECKOUT &middot; VERIFIED</text>
+                            <text x="20" y="64" class="r-strike">&#8377;5,000</text>
+                            <line x1="18" y1="58" x2="88" y2="58" stroke="#b44c2f" stroke-width="2.4" class="strike-draw" />
+                            <text x="102" y="66" class="r-price-lg">&#8377;4,200</text>
+                            <line x1="20" y1="84" x2="230" y2="84" stroke="#e1ddd4" stroke-width="1" />
+                            <text x="20" y="106" class="r-meta-sm">Charges agreed chat offer, not listed price.</text>
+                            <!-- Verified Stamp -->
+                            <g transform="translate(20, 120)">
+                              <g class="stamp-pop">
+                                <rect x="0" y="0" width="210" height="28" rx="4" fill="#e6f2ec" stroke="#1e7f56" stroke-width="1.2" />
+                                <text x="105" y="18.5" text-anchor="middle" class="r-paid">&#10003; PAYMENT CAPTURED &middot; &#8377;800 SAVED</text>
+                              </g>
+                            </g>
+                          </g>
+                          <!-- Crisp geometric confetti ticks -->
+                          <g class="confetti-burst" aria-hidden="true">
+                            <rect x="176" y="42" width="7" height="7" fill="#b44c2f" transform="rotate(20 176 42)" />
+                            <rect x="462" y="48" width="6" height="6" fill="#1b3b6f" transform="rotate(-15 462 48)" />
+                            <circle cx="164" cy="96" r="3.5" fill="#1e7f56" />
+                            <circle cx="478" cy="102" r="3.5" fill="#d6b87c" />
+                            <rect x="218" y="16" width="8" height="4" fill="#1b3b6f" transform="rotate(35 218 16)" />
+                            <rect x="424" y="18" width="8" height="4" fill="#b44c2f" transform="rotate(-30 424 18)" />
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>03 / Checkout</strong> &mdash; Stripe Checkout charges the negotiated &#8377;4,200 price. Buyers save, sellers close faster.</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Reel Controls -->
+                  <div class="reel-controls">
+                    <div class="reel-tabs">
+                      <button type="button" class="reel-tab is-active" data-goto="0"><span>01</span> List</button>
+                      <button type="button" class="reel-tab" data-goto="1"><span>02</span> Bargain</button>
+                      <button type="button" class="reel-tab" data-goto="2"><span>03</span> Checkout</button>
+                    </div>
+                    <div class="reel-right-ctrl">
+                      <div class="reel-bar"><i class="reel-bar-fill"></i></div>
+                      <button type="button" class="reel-play" aria-label="Pause reel">Pause</button>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="proj-desc">
+                  Three-microservice platform (User, Listing, Chat) with isolated PostgreSQL and MongoDB databases, Docker Compose, Nginx SPA routing, and Kubernetes manifests.
+                </p>
+
+                <div class="proj-footer">
+                  <button type="button" class="link-arrow" data-case="molbhaav">Read case study <span aria-hidden="true">&rarr;</span></button>
+                  <div class="proj-links">
+                    <a href="https://github.com/anshhh14/MOL-BHAAV" target="_blank" rel="noopener">Team repository</a>
+                    <a href="https://github.com/devanshpandeyofficial6-bit/tagg-microservices" target="_blank" rel="noopener">v1 repository</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02: SUNWAI -->
+            <article class="proj-row reveal">
+              <div class="proj-index" data-parallax="0.012">02</div>
+              <div class="proj-main">
+                <div class="proj-top">
+                  <div>
+                    <h3>SUNWAI</h3>
+                    <p class="proj-subtitle">Civic issue reporting and accountability platform</p>
+                  </div>
+                  <span class="proj-meta">Hackathon &middot; Team Git Bash</span>
+                </div>
+
+                <!-- 3D Interactive Storyboard Reel: SUNWAI -->
+                <div class="reel-stage" data-reel="sunwai">
+                  <div class="reel-viewport" data-tilt-stage>
+                    <div class="reel-3d-inner">
+                      <!-- Scene 1: Citizen reports in <30s -->
+                      <div class="reel-scene is-active" data-scene="0">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Citizen reports a broken streetlight in under 30 seconds">
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Road & broken street lamp -->
+                          <g transform="translate(422, 42)">
+                            <rect x="34" y="20" width="8" height="156" fill="#464b54" />
+                            <path d="M38,22 H-10" stroke="#464b54" stroke-width="7" stroke-linecap="round" />
+                            <ellipse cx="-14" cy="28" rx="14" ry="7" fill="#c4beb0" />
+                            <!-- Flicker spark -->
+                            <path class="spark-blink" d="M-24,38 L-16,46 M-6,38 L-12,48 M-14,34 V52" stroke="#b44c2f" stroke-width="2" stroke-linecap="round" />
+                            <!-- Pothole -->
+                            <ellipse cx="18" cy="176" rx="44" ry="10" fill="#2d3138" opacity="0.7" />
+                          </g>
+                          <!-- Citizen Character snapping photo -->
+                          <g class="char char-bob-a" transform="translate(158, 86)">
+                            <circle cx="0" cy="0" r="17" fill="#d4a07a" />
+                            <path d="M-16,-3 C-14,-21 15,-21 17,-3 C11,-10 -9,-10 -16,-3 Z" fill="#1e2430" />
+                            <circle cx="-4" cy="1" r="1.8" fill="#151412" /><circle cx="7" cy="1" r="1.8" fill="#151412" />
+                            <path d="M-4,8 Q2,11 7,8" stroke="#151412" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                            <path d="M-24,22 Q0,16 24,22 L28,84 H-28 Z" fill="#b44c2f" />
+                            <!-- Arm holding phone -->
+                            <path d="M22,30 L64,26" stroke="#b44c2f" stroke-width="11" stroke-linecap="round" />
+                            <rect x="64" y="8" width="22" height="36" rx="4" fill="#151412" />
+                            <rect x="67" y="13" width="16" height="24" rx="2" fill="#e8eef7" />
+                            <rect x="-18" y="84" width="13" height="44" rx="5" fill="#2d3138" />
+                            <rect x="5" y="84" width="13" height="44" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Camera scan cone -->
+                          <polygon points="246,104 410,60 410,168" fill="rgba(27,59,111,0.08)" class="scan-cone" />
+                          <!-- Floating GPS Pill -->
+                          <g class="chip-float" transform="translate(260, 32)">
+                            <circle cx="16" cy="16" r="12" class="radar-ring" />
+                            <rect x="0" y="0" width="160" height="32" rx="16" fill="#1b3b6f" />
+                            <text x="80" y="20" text-anchor="middle" class="r-pill">&#128205; GPS Auto &middot; &lt;30s</text>
+                          </g>
+                          <g class="chip-float-b" transform="translate(274, 166)">
+                            <rect x="0" y="0" width="136" height="26" rx="13" fill="#ffffff" stroke="#1b3b6f" stroke-width="1.1" />
+                            <text x="68" y="17" text-anchor="middle" class="r-chat-s">No login required</text>
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>01 / Capture</strong> &mdash; Any citizen snaps a photo with instant GPS &amp; reverse geocoding in under 30 seconds.</div>
+                      </div>
+
+                      <!-- Scene 2: Cluster & Dispatch Van -->
+                      <div class="reel-scene" data-scene="1">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Duplicate reports merge into a 50m cluster and dispatch a field van">
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Map card base -->
+                          <rect x="76" y="28" width="488" height="178" rx="10" fill="#f7f5f0" stroke="#c4beb0" stroke-width="1.2" />
+                          <path d="M100,148 Q210,88 320,122 T536,92" fill="none" stroke="#1b3b6f" stroke-width="2.5" stroke-dasharray="7 6" class="route-dash" />
+                          <!-- 3 citizen pins merging into 50m zone -->
+                          <circle cx="242" cy="112" r="46" fill="rgba(27,59,111,0.08)" stroke="#1b3b6f" stroke-dasharray="4 4" />
+                          <g class="pin-merge-a"><circle cx="218" cy="96" r="8" fill="#b44c2f" /><circle cx="218" cy="96" r="3" fill="#fff" /></g>
+                          <g class="pin-merge-b"><circle cx="268" cy="126" r="8" fill="#b44c2f" /><circle cx="268" cy="126" r="3" fill="#fff" /></g>
+                          <circle cx="242" cy="112" r="11" fill="#1b3b6f" />
+                          <text x="242" y="116" text-anchor="middle" class="r-pill" style="font-size:9px">3&rarr;1</text>
+                          <text x="242" y="176" text-anchor="middle" class="r-chat-s">50m Spatial Cluster</text>
+                          <!-- Field Dispatch Van driving -->
+                          <g class="van-drive">
+                            <rect x="0" y="0" width="76" height="36" rx="6" fill="#1b3b6f" />
+                            <rect x="52" y="7" width="18" height="15" rx="3" fill="#dbe6f5" />
+                            <rect x="8" y="9" width="36" height="12" rx="2" fill="#faf9f6" opacity="0.9" />
+                            <text x="26" y="18" text-anchor="middle" style="font-size:7px;font-weight:700;fill:#1b3b6f;font-family:Inter,sans-serif">TEAM</text>
+                            <circle cx="18" cy="36" r="7" fill="#151412" /><circle cx="18" cy="36" r="2.5" fill="#fff" />
+                            <circle cx="58" cy="36" r="7" fill="#151412" /><circle cx="58" cy="36" r="2.5" fill="#fff" />
+                          </g>
+                          <!-- Efficiency badge -->
+                          <g transform="translate(384, 42)">
+                            <rect x="0" y="0" width="160" height="44" rx="8" fill="#ffffff" stroke="#1b3b6f" stroke-width="1.2" />
+                            <text x="80" y="20" text-anchor="middle" class="r-price" style="font-size:16px">~62% Less Travel</text>
+                            <text x="80" y="35" text-anchor="middle" class="r-meta-sm">Simulated batch routing</text>
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>02 / Cluster &amp; Dispatch</strong> &mdash; Duplicate complaints merge into one optimized route (est. 62% less simulated travel).</div>
+                      </div>
+
+                      <!-- Scene 3: Citizen Photo Trust Loop -->
+                      <div class="reel-scene" data-scene="2">
+                        <svg class="reel-svg" viewBox="0 0 640 250" role="img" aria-label="Citizen verifies fixed issue closing the Trust Loop and boosting Ward Civic Health Score">
+                          <ellipse cx="320" cy="222" rx="250" ry="18" class="stage-shadow" />
+                          <!-- Field Worker (left) -->
+                          <g class="char char-bob-a" transform="translate(120, 88)">
+                            <circle cx="0" cy="0" r="16" fill="#d4a07a" />
+                            <!-- Safety Helmet -->
+                            <path d="M-18,-2 C-18,-20 18,-20 18,-2 Z" fill="#d99a2b" />
+                            <rect x="-20" y="-4" width="40" height="4" rx="2" fill="#b87f1e" />
+                            <circle cx="-4" cy="2" r="1.7" fill="#151412" /><circle cx="6" cy="2" r="1.7" fill="#151412" />
+                            <path d="M-4,8 Q1,12 6,8" stroke="#151412" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#1e7f56" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Citizen approving (right) -->
+                          <g class="char char-jump-b" transform="translate(520, 88)">
+                            <circle cx="0" cy="0" r="16" fill="#e5b899" />
+                            <path d="M-15,-4 C-13,-20 14,-20 16,-4 C10,-10 -8,-10 -15,-4 Z" fill="#1e2430" />
+                            <circle cx="-5" cy="1" r="1.7" fill="#151412" /><circle cx="5" cy="1" r="1.7" fill="#151412" />
+                            <path d="M-5,7 Q1,13 7,7" stroke="#151412" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                            <path d="M-22,20 Q0,15 22,20 L25,78 H-25 Z" fill="#b44c2f" />
+                            <path d="M-22,28 L-44,8" stroke="#b44c2f" stroke-width="10" stroke-linecap="round" />
+                            <rect x="-16" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                            <rect x="4" y="78" width="12" height="42" rx="5" fill="#2d3138" />
+                          </g>
+                          <!-- Trust Loop Verification Card -->
+                          <g class="float-card" transform="translate(194, 34)">
+                            <rect x="10" y="10" width="252" height="162" rx="10" fill="rgba(21,20,18,0.1)" />
+                            <rect x="0" y="0" width="252" height="162" rx="10" fill="#ffffff" stroke="#1e7f56" stroke-width="1.4" />
+                            <text x="20" y="28" class="r-eyebrow" style="fill:#1e7f56">CITIZEN TRUST LOOP</text>
+                            <text x="20" y="52" class="r-title">Issue #482 Resolved</text>
+                            <text x="20" y="70" class="r-meta-sm">Original reporter confirmed with after-photo.</text>
+                            <!-- Progress bar representing Ward Health Score -->
+                            <text x="20" y="98" class="r-meta-sm">Ward Civic Health Score (sample)</text>
+                            <rect x="20" y="108" width="212" height="10" rx="5" fill="#e1ddd4" />
+                            <rect x="20" y="108" width="182" height="10" rx="5" fill="#1e7f56" class="score-grow" />
+                            <g transform="translate(20, 128)">
+                              <g class="stamp-pop">
+                                <rect x="0" y="0" width="212" height="24" rx="4" fill="#e6f2ec" stroke="#1e7f56" stroke-width="1" />
+                                <text x="106" y="16" text-anchor="middle" class="r-paid">&#10003; TICKET CLOSED BY CITIZEN</text>
+                              </g>
+                            </g>
+                          </g>
+                        </svg>
+                        <div class="reel-caption"><strong>03 / Trust Loop</strong> &mdash; No silent closures: citizens confirm fixes with a photo, feeding Ward Health Score dashboards (28 sample cities).</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Reel Controls -->
+                  <div class="reel-controls">
+                    <div class="reel-tabs">
+                      <button type="button" class="reel-tab is-active" data-goto="0"><span>01</span> Capture</button>
+                      <button type="button" class="reel-tab" data-goto="1"><span>02</span> Dispatch</button>
+                      <button type="button" class="reel-tab" data-goto="2"><span>03</span> Verify</button>
+                    </div>
+                    <div class="reel-right-ctrl">
+                      <div class="reel-bar"><i class="reel-bar-fill"></i></div>
+                      <button type="button" class="reel-play" aria-label="Pause reel">Pause</button>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="proj-desc">
+                  Photo-first reporting system removing login friction while preventing silent closures through spatial clustering, SLA escalation, and citizen-verified sign-off.
+                </p>
+
+                <div class="proj-footer">
+                  <button type="button" class="link-arrow" data-case="sunwai">Read case study <span aria-hidden="true">&rarr;</span></button>
+                  <div class="proj-links">
+                    <a href="https://github.com/devanshpandeyofficial6-bit/SUNWAI-civic_problems" target="_blank" rel="noopener">GitHub repository</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SKILLS ══ -->
+    <section class="band" id="skills">
+      <div class="container">
+        <hr class="rule rule-draw" />
+        <div class="band-grid band-spaced">
+          <div class="band-label reveal">
+            <h2>Skills</h2>
+          </div>
+
+          <div class="band-content">
+            <table class="spec-table">
+              <tbody>
+                <tr class="reveal" style="--i: 0">
+                  <th>Communication &amp; Operations</th>
+                  <td>Fluent English (written and verbal), executive and personal assistance, collaborator outreach, campaign coordination, brand and stakeholder communication, public speaking, presentations, event coordination, creative writing</td>
+                </tr>
+                <tr class="reveal" style="--i: 1">
+                  <th>Programming &amp; DSA</th>
+                  <td>C++, Java, Python (Data Structures and Algorithms in progress), C, JavaScript, SQL</td>
+                </tr>
+                <tr class="reveal" style="--i: 2">
+                  <th>Web &amp; Architecture</th>
+                  <td>React 19, React Router v7, Next.js, Vite, Tailwind CSS, Node.js, Express.js, REST APIs, microservices, JWT, bcrypt, Stripe, Nginx</td>
+                </tr>
+                <tr class="reveal" style="--i: 3">
+                  <th>Cloud, DevOps &amp; Databases</th>
+                  <td>AWS S3 (SDK v3, multer-s3; fundamentals to intermediate), Docker, Docker Compose, multi-stage builds, Kubernetes (Deployments, NodePort, readiness probes), PostgreSQL, MongoDB (Mongoose), Git</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PUBLICATIONS, AWARDS & CERTIFICATIONS ══ -->
+    <section class="band" id="publications">
+      <div class="container">
+        <hr class="rule rule-draw" />
+        <div class="band-grid band-spaced">
+          <div class="band-label reveal">
+            <h2>Publications &amp; Awards</h2>
+          </div>
+
+          <div class="band-content">
+            <div class="two-col-editorial">
+              <div class="reveal">
+                <h3 class="sub-cap">Published Anthologies <span class="handle">@anteros_pen</span></h3>
+                <ul class="ledger">
+                  <li class="ledger-item"><strong>Planet&rsquo;s Palette</strong><span>Edited by Chandana Kasipuram</span></li>
+                  <li class="ledger-item"><strong>Echoes of Unspoken</strong><span>Brown Page Publication</span></li>
+                  <li class="ledger-item"><strong>Whispered Metaphor</strong><span>Brown Page Publication</span></li>
+                  <li class="ledger-item"><strong>Parents&rsquo; Paradise</strong><span>Saw Publication (MSME-certified)</span></li>
+                </ul>
+              </div>
+
+              <div class="reveal" style="--i: 1">
+                <h3 class="sub-cap">Recognition</h3>
+                <ul class="ledger">
+                  <li class="ledger-item"><strong>Runner-Up, Business Pitch</strong><span>Next Gen Venture</span></li>
+                  <li class="ledger-item"><strong>Winner, PosterVerse</strong><span>Visual presentation &amp; Q&amp;A</span></li>
+                </ul>
+
+                <h3 class="sub-cap sub-cap-gap">Certifications</h3>
+                <ul class="ledger">
+                  <li class="ledger-item"><strong>Cloud Computing Virtual Internship</strong><span>IBM, Jun to Aug 2026</span></li>
+                  <li class="ledger-item"><strong>Web Development</strong><span>Novitech</span></li>
+                  <li class="ledger-item"><strong>C Programming</strong><span>Certificate of Excellence</span></li>
+                  <li class="ledger-item"><strong>C++ Programming</strong><span>Certificate of Excellence</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="band band-last" id="contact">
+      <div class="container">
+        <hr class="rule rule-draw" />
+        <div class="band-grid band-spaced">
+          <div class="band-label reveal">
+            <h2>Contact</h2>
+            <p class="label-note">Open to internships and thoughtful collaborations.</p>
+          </div>
+
+          <div class="band-content reveal">
+            <div class="contact-grid">
+              <div class="contact-info">
+                <p class="contact-lead">
+                  If you are hiring for Founder&rsquo;s Office, Operations, Community, Content, Product, or Software internships, I would be glad to hear from you.
+                </p>
+                <dl class="facts-list facts-compact">
+                  <div>
+                    <dt>Email</dt>
+                    <dd><a href="mailto:devanshpandeyofficial6@gmail.com">devanshpandeyofficial6@gmail.com</a></dd>
+                  </div>
+                  <div>
+                    <dt>Phone</dt>
+                    <dd><a href="tel:+919794130719">+91 97941 30719</a></dd>
+                  </div>
+                  <div>
+                    <dt>Location</dt>
+                    <dd>Kanpur, Uttar Pradesh, India</dd>
+                  </div>
+                  <div>
+                    <dt>Elsewhere</dt>
+                    <dd class="fact-links">
+                      <a href="https://www.linkedin.com/in/devanshpandey01" target="_blank" rel="noopener">LinkedIn</a>
+                      <a href="https://github.com/devanshpandeyofficial6-bit" target="_blank" rel="noopener">GitHub</a>
+                      <a href="resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <form class="editorial-form" id="contactForm">
+                <div class="field">
+                  <label for="fName">Name</label>
+                  <input type="text" id="fName" name="name" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="fEmail">Email</label>
+                  <input type="email" id="fEmail" name="email" placeholder="you@company.com" required />
+                </div>
+                <div class="field">
+                  <label for="fRole">Regarding</label>
+                  <select id="fRole" name="role">
+                    <option value="Founder's Office / Operations Internship">Founder&rsquo;s Office or Operations Internship</option>
+                    <option value="Community / Content / Outreach Role">Community, Content, or Outreach Role</option>
+                    <option value="Software / Full-Stack / Cloud Internship">Software, Full-Stack, or Cloud Internship</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fMsg">Message</label>
+                  <textarea id="fMsg" name="message" rows="3" placeholder="Brief note about the role or conversation..." required></textarea>
+                </div>
+                <button type="submit" class="btn-wipe"><span>Compose Email</span></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Devansh Pandey</span>
+      <span>Kanpur, India</span>
+      <a href="#top" class="footer-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Editorial Side-Drawer Case Study -->
+  <div class="sheet-backdrop" id="sheetBackdrop" aria-hidden="true">
+    <aside class="case-sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head">
+        <span class="sheet-eyebrow" id="sheetEyebrow"></span>
+        <button type="button" class="sheet-close" id="sheetClose" aria-label="Close case study">Close</button>
+      </div>
+      <h3 class="sheet-title" id="sheetTitle"></h3>
+      <p class="sheet-lead" id="sheetLead"></p>
+      <div class="sheet-rule"></div>
+      <h4 class="sheet-cap">Architecture / Flow</h4>
+      <p class="sheet-flow" id="sheetFlow"></p>
+      <h4 class="sheet-cap">Implementation Notes</h4>
+      <ul class="clean-list" id="sheetList"></ul>
+      <h4 class="sheet-cap">Technologies &amp; Focus</h4>
+      <p class="sheet-tech" id="sheetTech"></p>
+      <div class="sheet-links" id="sheetLinks"></div>
+    </aside>
+  </div>
+
+  <!-- Persistent Scroll-Following 3D Page Guide -->
+  <div class="page-guide is-hero" id="pageGuide" data-pose="wave" aria-live="polite">
+    <!-- Floating contextual speech bubble (keeps crisp 1:1 font size in both hero and docked states) -->
+    <button type="button" class="guide-bubble" id="guideBubble" aria-label="Jump to next section">
+      <span class="guide-msg" id="guideGreeting">Hi! I&rsquo;m your guide</span>
+      <span class="guide-step" id="guideStep" aria-hidden="true">&darr;</span>
+    </button>
+
+    <!-- Main clickable 3D character -->
+    <button type="button" class="guide-trigger" id="heroGuide" aria-label="Scroll to next section">
+      <div class="guide-scale-wrap" id="guideScaleWrap">
+        <div class="guide-3d" id="guide3d">
+          <!-- Scroll progress ring visible when docked -->
+          <svg class="guide-ring" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="56" class="guide-ring-bg" />
+            <circle cx="60" cy="60" r="56" class="guide-ring-fill" id="guideRingFill" />
+          </svg>
+
+          <!-- 3D floating backplate -->
+          <span class="guide-plate" aria-hidden="true"></span>
+
+          <!-- Tailored illustrated character SVG -->
+          <svg class="guide-svg" viewBox="0 0 190 212" fill="none" aria-hidden="true">
+            <ellipse cx="94" cy="198" rx="56" ry="9" class="guide-shadow" />
+            <ellipse cx="94" cy="196" rx="68" ry="12" stroke="var(--accent)" stroke-width="0.9" stroke-dasharray="4 5" opacity="0.38" />
+
+            <g class="guide-float">
+              <rect x="74" y="150" width="14" height="39" rx="6" fill="#23262c" />
+              <rect x="98" y="150" width="14" height="39" rx="6" fill="#23262c" />
+              <ellipse cx="79" cy="190" rx="10" ry="4.5" fill="#151412" />
+              <ellipse cx="107" cy="190" rx="10" ry="4.5" fill="#151412" />
+
+              <!-- Left waving arm ("Hi!") -->
+              <g class="guide-wave-arm">
+                <path d="M68,94 L42,66" stroke="#1b3b6f" stroke-width="14" stroke-linecap="round" />
+                <path d="M42,66 L36,48" stroke="#1b3b6f" stroke-width="12" stroke-linecap="round" />
+                <circle cx="35" cy="44" r="8" fill="#e5b899" />
+                <rect x="31" y="51" width="11" height="4" rx="1.5" fill="#faf9f6" transform="rotate(-18 36 53)" />
+              </g>
+
+              <!-- Royal Navy Blazer -->
+              <path d="M64,86 Q93,76 122,86 L126,154 H60 Z" fill="#1b3b6f" />
+              <path d="M93,82 L122,86 L126,154 H93 Z" fill="rgba(0,0,0,0.14)" />
+              <path d="M80,82 L93,118 L106,82 Z" fill="#faf9f6" />
+              <path d="M78,83 L93,122 L83,108 L70,88 Z" fill="#142d57" />
+              <path d="M108,83 L93,122 L103,108 L116,88 Z" fill="#142d57" />
+              <circle cx="93" cy="128" r="2.2" fill="#d6b87c" />
+              <circle cx="93" cy="140" r="2.2" fill="#d6b87c" />
+              <polygon points="106,108 117,108 114,102 108,104" fill="#d6b87c" />
+
+              <!-- Right arm pointing forward -->
+              <g class="guide-point-arm">
+                <path d="M118,95 L146,114" stroke="#1b3b6f" stroke-width="14" stroke-linecap="round" />
+                <path d="M146,114 L158,128" stroke="#1b3b6f" stroke-width="12" stroke-linecap="round" />
+                <rect x="148" y="119" width="11" height="4" rx="1.5" fill="#faf9f6" transform="rotate(42 153 121)" />
+                <circle cx="161" cy="132" r="7.5" fill="#e5b899" />
+                <path d="M164,135 L174,145" stroke="#e5b899" stroke-width="4.5" stroke-linecap="round" />
+              </g>
+
+              <rect x="86" y="68" width="14" height="14" rx="5" fill="#d9a886" />
+
+              <g class="guide-head" id="guideHead">
+                <circle cx="71" cy="52" r="5" fill="#dfb08f" />
+                <circle cx="115" cy="52" r="5" fill="#dfb08f" />
+                <ellipse cx="93" cy="50" rx="22" ry="24" fill="#e5b899" />
+                <path d="M70,46 C70,22 116,20 116,46 C113,34 103,31 94,34 C84,31 74,35 70,46 Z" fill="#1d222b" />
+                <path d="M76,30 C84,21 102,22 108,30 C100,26 86,26 76,30 Z" fill="#2c3340" />
+                <path d="M81,44 Q85,42 89,44" stroke="#1d222b" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                <path d="M97,44 Q101,42 105,44" stroke="#1d222b" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                <g class="guide-eyes" id="guideEyes">
+                  <circle cx="85" cy="50" r="2.2" fill="#151412" />
+                  <circle cx="101" cy="50" r="2.2" fill="#151412" />
+                  <circle cx="85.8" cy="49.2" r="0.7" fill="#ffffff" />
+                  <circle cx="101.8" cy="49.2" r="0.7" fill="#ffffff" />
+                </g>
+                <path d="M87,59 Q93,64 99,59" stroke="#151412" stroke-width="1.7" fill="none" stroke-linecap="round" />
+                <circle cx="79" cy="56" r="3" fill="#d98c72" opacity="0.28" />
+                <circle cx="107" cy="56" r="3" fill="#d98c72" opacity="0.28" />
+              </g>
+
+              <g class="guide-arrow-cue" transform="translate(170, 152)">
+                <path d="M0,0 L7,7 L14,0" stroke="var(--accent)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+
+              <!-- ══ SECTION-SPECIFIC ANIMATED PROPS (outer <g> preserves SVG position!) ══ -->
+              <!-- About: Thinking spark above head -->
+              <g class="guide-prop prop-think">
+                <circle cx="132" cy="28" r="3" fill="var(--gold-accent)" />
+                <circle cx="144" cy="18" r="5" fill="var(--gold-accent)" opacity="0.88" />
+                <circle cx="158" cy="12" r="2.2" fill="var(--accent)" />
+              </g>
+
+              <!-- Experience: Clipboard checklist held on the left -->
+              <g transform="translate(8, 92)">
+                <g class="guide-prop prop-clipboard">
+                  <rect x="0" y="6" width="46" height="58" rx="4" fill="#ffffff" stroke="#1b3b6f" stroke-width="1.6" />
+                  <rect x="13" y="1" width="20" height="9" rx="2.5" fill="#d6b87c" stroke="#1b3b6f" stroke-width="1" />
+                  <path d="M9,22 l3,3 6,-6" stroke="#1e7f56" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="22" y1="22" x2="38" y2="22" stroke="#1b3b6f" stroke-width="2" stroke-linecap="round" />
+                  <path d="M9,34 l3,3 6,-6" stroke="#1e7f56" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="22" y1="34" x2="38" y2="34" stroke="#1b3b6f" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="12" cy="46" r="2.4" fill="#d6b87c" />
+                  <line x1="22" y1="46" x2="36" y2="46" stroke="#c4beb0" stroke-width="2" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Projects: Mini glowing laptop presented cleanly in front -->
+              <g transform="translate(51, 108)">
+                <g class="guide-prop prop-laptop">
+                  <rect x="8" y="0" width="68" height="42" rx="4" fill="#151412" stroke="#d6b87c" stroke-width="1.3" />
+                  <rect x="12" y="4" width="60" height="34" rx="2" fill="#1b3b6f" />
+                  <rect x="17" y="10" width="28" height="3.5" rx="1.5" fill="#d6b87c" />
+                  <rect x="17" y="17" width="44" height="3" rx="1.5" fill="#faf9f6" opacity="0.7" />
+                  <rect x="17" y="24" width="34" height="3" rx="1.5" fill="#9bb8de" opacity="0.85" />
+                  <rect x="17" y="30" width="18" height="4" rx="2" fill="#52c592" />
+                  <path d="M0,43 H84 L78,49 H6 Z" fill="#c4beb0" stroke="#464b54" stroke-width="0.9" />
+                </g>
+              </g>
+
+              <!-- Skills: Three orbiting skill spheres (Navy, Gold, Emerald) -->
+              <g class="guide-prop prop-juggle">
+                <g class="orbit-ring">
+                  <circle cx="28" cy="48" r="8" fill="#1b3b6f" stroke="#faf9f6" stroke-width="1.4" />
+                  <circle cx="158" cy="44" r="7.5" fill="#d6b87c" stroke="#151412" stroke-width="0.9" />
+                  <circle cx="94" cy="12" r="7" fill="#1e7f56" stroke="#faf9f6" stroke-width="1.4" />
+                </g>
+                <ellipse cx="93" cy="48" rx="64" ry="20" stroke="var(--accent)" stroke-width="0.9" stroke-dasharray="4 5" opacity="0.4" />
+              </g>
+
+              <!-- Publications: Open ivory poetry anthology held in front -->
+              <g transform="translate(46, 102)">
+                <g class="guide-prop prop-book">
+                  <path d="M47,12 C34,5 16,6 4,12 V54 C16,48 34,47 47,54 Z" fill="#faf9f6" stroke="#1b3b6f" stroke-width="1.5" />
+                  <path d="M47,12 C60,5 78,6 90,12 V54 C78,48 60,47 47,54 Z" fill="#f2efe9" stroke="#1b3b6f" stroke-width="1.5" />
+                  <line x1="47" y1="12" x2="47" y2="54" stroke="#d6b87c" stroke-width="2.4" />
+                  <line x1="12" y1="22" x2="38" y2="20" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" />
+                  <line x1="12" y1="30" x2="36" y2="28" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" />
+                  <line x1="12" y1="38" x2="30" y2="36" stroke="#d6b87c" stroke-width="1.4" stroke-linecap="round" />
+                  <line x1="56" y1="20" x2="82" y2="22" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" />
+                  <line x1="56" y1="28" x2="80" y2="30" stroke="#9ca3af" stroke-width="1.4" stroke-linecap="round" />
+                  <line x1="56" y1="36" x2="72" y2="38" stroke="#1b3b6f" stroke-width="1.4" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Contact: Paper plane launching upward -->
+              <g transform="translate(132, 16)">
+                <g class="guide-prop prop-send">
+                  <g class="plane-fly">
+                    <polygon points="0,18 38,0 24,30 16,18" fill="#faf9f6" stroke="#1b3b6f" stroke-width="1.4" stroke-linejoin="round" />
+                    <polygon points="16,18 38,0 22,22" fill="#d6b87c" />
+                    <path d="M-12,32 Q-4,26 4,22" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="3 3" fill="none" />
+                  </g>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </button>
+
+    <!-- Subtle minimize toggle (visible when docked) -->
+    <button type="button" class="guide-min-btn" id="guideMinBtn" aria-label="Minimize guide" title="Hide guide">&times;</button>
+  </div>
+
+  <!-- Minimal restore chip when guide is hidden -->
+  <button type="button" class="guide-restore" id="guideRestore" aria-label="Show page guide">
+    <span class="restore-dot" aria-hidden="true"></span>
+    <span>Hi! Guide</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
