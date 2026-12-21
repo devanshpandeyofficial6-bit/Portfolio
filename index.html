@@ -4,7 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Devansh Pandey</title>
-  <meta name="description" content="Devansh Pandey - Second-year B.Tech CSE (AI) student at MPEC Kanpur working across operations, communication, full-stack development, and cloud fundamentals." />
+  <meta name="description" content="Devansh Pandey — B.Tech CSE (AI) student at MPEC Kanpur working across Founder's Office, operations, brand communication, full-stack microservices, and cloud." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://devanshpandeyofficial6-bit.github.io/" />
+  <meta property="og:title" content="Devansh Pandey — Operations, Communication & Full-Stack AI" />
+  <meta property="og:description" content="B.Tech CSE (AI) student with 1 year of executive & brand assistance, IBM Cloud virtual internship, published poet across 4 anthologies, and full-stack microservices projects." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Devansh Pandey — Portfolio" />
+  <meta name="twitter:description" content="Operations, Communication, Full-Stack & Cloud — Kanpur, India." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b3b6f'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23faf9f6'%3EDP%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
@@ -777,7 +785,12 @@
                 <dl class="facts-list facts-compact">
                   <div>
                     <dt>Email</dt>
-                    <dd><a href="mailto:devanshpandeyofficial6@gmail.com">devanshpandeyofficial6@gmail.com</a></dd>
+                    <dd>
+                      <a href="mailto:devanshpandeyofficial6@gmail.com">devanshpandeyofficial6@gmail.com</a>
+                      <span class="dd-sub">
+                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=devanshpandeyofficial6@gmail.com&amp;su=Internship%20Opportunity" target="_blank" rel="noopener">Open in Gmail &nearr;</a>
+                      </span>
+                    </dd>
                   </div>
                   <div>
                     <dt>Phone</dt>
@@ -820,7 +833,18 @@
                   <label for="fMsg">Message</label>
                   <textarea id="fMsg" name="message" rows="3" placeholder="Brief note about the role or conversation..." required></textarea>
                 </div>
-                <button type="submit" class="btn-wipe"><span>Compose Email</span></button>
+                <div class="form-actions">
+                  <button type="submit" class="btn-wipe" id="formSubmitBtn"><span>Prepare Message</span></button>
+                  <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+                </div>
+                <div class="form-handoff" id="formHandoff" hidden>
+                  <p class="handoff-title">Your note is ready. Choose how to send it:</p>
+                  <div class="handoff-links">
+                    <a href="#" target="_blank" rel="noopener" class="handoff-btn primary" id="handoffGmail">Open in Gmail &nearr;</a>
+                    <a href="#" class="handoff-btn" id="handoffMailto">Default Mail App</a>
+                    <button type="button" class="handoff-btn" id="handoffCopy">Copy Message</button>
+                  </div>
+                </div>
               </form>
             </div>
           </div>

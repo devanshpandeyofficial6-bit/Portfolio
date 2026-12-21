@@ -657,17 +657,68 @@
     }
   }
 
-  /* ── 16. Mailto contact form ── */
-  document.getElementById("contactForm")?.addEventListener("submit", (e) => {
+  /* ── 16. Recruiter-Proof Contact Form (supports optional Formspree/Web3Forms endpoint) ── */
+  const FORM_ENDPOINT = ""; // Optional: paste your https://formspree.io/f/XXXX endpoint here for direct in-page delivery
+  const contactForm = document.getElementById("contactForm");
+  const formStatus = document.getElementById("formStatus");
+  const formHandoff = document.getElementById("formHandoff");
+  const handoffGmail = document.getElementById("handoffGmail");
+  const handoffMailto = document.getElementById("handoffMailto");
+  const handoffCopy = document.getElementById("handoffCopy");
+  let lastDraftText = "";
+
+  contactForm?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const name = document.getElementById("fName").value.trim();
     const email = document.getElementById("fEmail").value.trim();
     const role = document.getElementById("fRole").value;
     const msg = document.getElementById("fMsg").value.trim();
-    const subject = encodeURIComponent(`${role} — ${name}`);
-    const body = encodeURIComponent(`Hi Devansh,\n\n${msg}\n\nBest,\n${name}\n(${email})`);
-    window.location.href = `mailto:devanshpandeyofficial6@gmail.com?subject=${subject}&body=${body}`;
-    showToast("Opening email draft…");
+    const subjectRaw = `${role} — ${name}`;
+    const bodyRaw = `Hi Devansh,\n\n${msg}\n\nBest,\n${name}\n(${email})`;
+    lastDraftText = `To: devanshpandeyofficial6@gmail.com\nSubject: ${subjectRaw}\n\n${bodyRaw}`;
+
+    const subject = encodeURIComponent(subjectRaw);
+    const body = encodeURIComponent(bodyRaw);
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=devanshpandeyofficial6@gmail.com&su=${subject}&body=${body}`;
+    const mailtoUrl = `mailto:devanshpandeyofficial6@gmail.com?subject=${subject}&body=${body}`;
+
+    if (handoffGmail) handoffGmail.href = gmailUrl;
+    if (handoffMailto) handoffMailto.href = mailtoUrl;
+
+    if (FORM_ENDPOINT) {
+      if (formStatus) formStatus.textContent = "Sending…";
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ name, email, role, message: msg }),
+        });
+        if (res.ok) {
+          if (formStatus) formStatus.textContent = "Message sent! I’ll reply shortly.";
+          if (formHandoff) formHandoff.hidden = true;
+          contactForm.reset();
+          showToast("Message sent successfully");
+          return;
+        }
+      } catch {
+        // Fall through to instant Gmail / Mail App / Copy options
+      }
+      if (formStatus) formStatus.textContent = "Use one of the direct send options below:";
+    } else {
+      if (formStatus) formStatus.textContent = "";
+    }
+
+    if (formHandoff) formHandoff.hidden = false;
+    showToast("Ready — click Open in Gmail or Copy Message");
+  });
+
+  handoffCopy?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(lastDraftText);
+      showToast("Message draft copied to clipboard");
+    } catch {
+      showToast("Copy devanshpandeyofficial6@gmail.com");
+    }
   });
 
   const yr = document.getElementById("year");
