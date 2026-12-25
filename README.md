@@ -5,7 +5,7 @@ Personal portfolio website for **Devansh Pandey** (B.Tech CSE — AI, Maharana P
 ## Features
 - Editorial ivory-and-ink design with light/dark theme toggle
 - Persistent scroll-following 3D guide character with 7 section-specific poses and props
-- Interactive 3D storyboard reels for **Mol Bhaav** and **SUNWAI**
+- Interactive 3D storyboard reels for **U-decide** (formerly Mol Bhaav / TAGG) and **SUNWAI**, plus the **Tivrin UX Audit Series**
 - Filterable Experience & Leadership timeline
 - Side-drawer technical case studies
 - Linked resume PDF (`resume.pdf`) and mailto contact form

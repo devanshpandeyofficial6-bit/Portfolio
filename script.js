@@ -274,20 +274,22 @@
   /* ── 11. Editorial side-drawer case studies ── */
   const CASES = {
     molbhaav: {
-      eyebrow: "Project 01 / Microservices Marketplace",
-      title: "Mol Bhaav",
-      lead: "A classifieds marketplace built around real-world bargaining. Buyers and sellers negotiate directly inside chat, and Stripe Checkout charges the agreed offer instead of the original listing price.",
-      flow: "React 19 + Nginx SPA → User Service (PostgreSQL, JWT) | Listing Service (PostgreSQL, AWS S3, Stripe) | Chat Service (MongoDB, offers)",
+      eyebrow: "Project 01 / Production Microservices Marketplace",
+      title: "U-decide",
+      lead: "A classifieds marketplace built around real-world bargaining where every price is a conversation. Deployed live across four Render services with PostgreSQL, MongoDB Atlas, and Redis.",
+      flow: "React 19 + Nginx Brotli Gateway → User Service (Postgres, Redis, Argon2id) | Listing Service (Postgres, Redis, BullMQ/Sharp WebP, Cloudinary/S3, optional Stripe) | Chat Service (MongoDB, Redis, offers)",
       notes: [
-        "Enforced strict database-per-service isolation with no shared tables across user, listing, and chat services.",
-        "Containerized all services with Docker Compose, named volumes, multi-stage Alpine builds, and Nginx SPA fallback routing.",
-        "Configured Kubernetes Deployment manifests, NodePort services, and HTTP readiness probes on /health endpoints.",
-        "Implemented JWT and bcrypt authentication, streaming uploads to AWS S3 with @aws-sdk/client-s3 and multer-s3, and single-item plus cart checkout flows.",
-        "Evolved through three iterations (TAGG, Mercato, and Mol Bhaav), rebuilding the frontend from vanilla HTML/CSS/JS into React 19, Vite, and Tailwind CSS.",
+        "Enforced strict database-per-service architecture across User, Listing, and Chat services with Redis caching, distributed rate limiting, and idempotency keys.",
+        "Hardened auth and resilience with Argon2id hashing, HttpOnly cookie sessions plus cross-origin Bearer token fallback, RBAC, and circuit breakers around Redis, Stripe, Cloudinary, and AWS S3.",
+        "Added BullMQ + Sharp WebP image processing, OpenTelemetry tracing, Prometheus metrics and alert rules, Kubernetes manifests (HPA, backup CronJob), Node integration tests, and GitHub Actions CI/CD.",
+        "Deployed live on Render via a free-tier Blueprint (Stripe optional on the demo environment) with dynamic Buyer/Seller theme switching and Light/Dark mode.",
+        "Evolved across four iterations from TAGG (v1) and Mol Bhaav (v2/v3) into U-decide (v4), with older repositories preserved for reference.",
       ],
-      tech: "React 19, React Router v7, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, MongoDB (Mongoose), Docker Compose, Kubernetes, AWS S3, multer-s3, Stripe, Nginx",
+      tech: "React 19, React Router v7, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, MongoDB (Mongoose), Redis, BullMQ, Sharp, Argon2id, Docker Compose, Kubernetes, Nginx (Brotli), OpenTelemetry, Prometheus, GitHub Actions, Render, Cloudinary, AWS S3, Stripe",
       links: [
-        { label: "Team repository (MOL-BHAAV)", url: "https://github.com/anshhh14/MOL-BHAAV" },
+        { label: "Live site (udecide-frontend.onrender.com)", url: "https://udecide-frontend.onrender.com" },
+        { label: "Current repository (u-decide)", url: "https://github.com/devanshpandeyofficial6-bit/u-decide" },
+        { label: "Older version (MOL-BHAAV)", url: "https://github.com/anshhh14/MOL-BHAAV" },
         { label: "v1 repository (tagg-microservices)", url: "https://github.com/devanshpandeyofficial6-bit/tagg-microservices" },
       ],
     },

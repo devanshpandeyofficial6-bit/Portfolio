@@ -313,16 +313,16 @@
           </div>
 
           <div class="band-content">
-            <!-- Project 01: Mol Bhaav -->
+            <!-- Project 01: U-decide -->
             <article class="proj-row reveal">
               <div class="proj-index" data-parallax="0.012">01</div>
               <div class="proj-main">
                 <div class="proj-top">
                   <div>
-                    <h3>Mol Bhaav</h3>
-                    <p class="proj-subtitle">Classifieds marketplace with in-chat bargaining</p>
+                    <h3>U-decide</h3>
+                    <p class="proj-subtitle">Production microservices marketplace with in-chat bargaining</p>
                   </div>
-                  <span class="proj-meta">Formerly TAGG &amp; Mercato</span>
+                  <span class="proj-meta">Formerly Mol Bhaav &amp; TAGG</span>
                 </div>
 
                 <!-- 3D Interactive Storyboard Reel: Mol Bhaav -->
@@ -366,13 +366,13 @@
                             <rect x="136" y="114" width="84" height="24" rx="12" fill="#1b3b6f" />
                             <text x="178" y="130" text-anchor="middle" class="r-pill">LISTED</text>
                           </g>
-                          <!-- Upload S3 sparkle chip -->
+                          <!-- Upload WebP chip -->
                           <g class="chip-float" transform="translate(460, 22)">
                             <rect x="0" y="0" width="96" height="24" rx="12" fill="#1b3b6f" />
-                            <text x="48" y="15.5" text-anchor="middle" class="r-pill">AWS S3 Upload</text>
+                            <text x="48" y="15.5" text-anchor="middle" class="r-pill">WebP Upload</text>
                           </g>
                         </svg>
-                        <div class="reel-caption"><strong>01 / List</strong> &mdash; Seller uploads photos streamed to AWS S3 and posts a listing at &#8377;5,000.</div>
+                        <div class="reel-caption"><strong>01 / List</strong> &mdash; Seller uploads photos converted to WebP (Cloudinary / AWS S3) and posts a listing at &#8377;5,000.</div>
                       </div>
 
                       <!-- Scene 2: Buyer & Seller Bargain in Chat -->
@@ -501,14 +501,16 @@
                 </div>
 
                 <p class="proj-desc">
-                  Three-microservice platform (User, Listing, Chat) with isolated PostgreSQL and MongoDB databases, Docker Compose, Nginx SPA routing, and Kubernetes manifests.
+                  Three-microservice platform (User, Listing, Chat) deployed live on Render with isolated PostgreSQL, MongoDB Atlas, and Redis stores, Argon2id auth, BullMQ WebP image jobs, circuit breakers, OpenTelemetry, Prometheus, Kubernetes manifests, and GitHub Actions CI/CD.
                 </p>
 
                 <div class="proj-footer">
                   <button type="button" class="link-arrow" data-case="molbhaav">Read case study <span aria-hidden="true">&rarr;</span></button>
                   <div class="proj-links">
-                    <a href="https://github.com/anshhh14/MOL-BHAAV" target="_blank" rel="noopener">Team repository</a>
-                    <a href="https://github.com/devanshpandeyofficial6-bit/tagg-microservices" target="_blank" rel="noopener">v1 repository</a>
+                    <a href="https://udecide-frontend.onrender.com" target="_blank" rel="noopener">Live site</a>
+                    <a href="https://github.com/devanshpandeyofficial6-bit/u-decide" target="_blank" rel="noopener">GitHub (v4)</a>
+                    <a href="https://github.com/anshhh14/MOL-BHAAV" target="_blank" rel="noopener">Mol Bhaav (v2/v3)</a>
+                    <a href="https://github.com/devanshpandeyofficial6-bit/tagg-microservices" target="_blank" rel="noopener">TAGG (v1)</a>
                   </div>
                 </div>
               </div>
@@ -684,6 +686,33 @@
                 </div>
               </div>
             </article>
+
+            <!-- Project 03: Tivrin UX Audit Series -->
+            <article class="proj-row reveal">
+              <div class="proj-index" data-parallax="0.012">03</div>
+              <div class="proj-main">
+                <div class="proj-top">
+                  <div>
+                    <h3>Tivrin UX Audit Series</h3>
+                    <p class="proj-subtitle">3-day product teardown &amp; interactive concept redesigns</p>
+                  </div>
+                  <span class="proj-meta">Product &amp; UX &middot; Dec 2026</span>
+                </div>
+
+                <p class="proj-desc">
+                  Audited three live product flows (Global Markets <code>/world</code>, Saved &amp; Applications <code>/app/applications</code>, and Smart Job Alerts <code>/alerts</code>) across India, UAE, US, and UK locales, shipping severity-ranked UX audits and interactive HTML/CSS concept redesigns addressing market-state consistency, currency mismatches, hidden review actions, and switch accessibility.
+                </p>
+
+                <div class="proj-footer">
+                  <span class="proj-meta">Live interactive redesigns</span>
+                  <div class="proj-links">
+                    <a href="https://devanshpandeyofficial6-bit.github.io/tivrin-world-redesign/" target="_blank" rel="noopener">/world</a>
+                    <a href="https://devanshpandeyofficial6-bit.github.io/tivrin-saved-redesign/" target="_blank" rel="noopener">/saved</a>
+                    <a href="https://devanshpandeyofficial6-bit.github.io/tivrin-alerts-redesign/" target="_blank" rel="noopener">/alerts</a>
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -711,11 +740,11 @@
                 </tr>
                 <tr class="reveal" style="--i: 2">
                   <th>Web &amp; Architecture</th>
-                  <td>React 19, React Router v7, Next.js, Vite, Tailwind CSS, Node.js, Express.js, REST APIs, microservices, JWT, bcrypt, Stripe, Nginx</td>
+                  <td>React 19, React Router v7, Next.js, Vite, Tailwind CSS, Node.js, Express.js, REST APIs, microservices, Argon2id, JWT, bcrypt, Stripe, Cloudinary, Nginx (Brotli)</td>
                 </tr>
                 <tr class="reveal" style="--i: 3">
                   <th>Cloud, DevOps &amp; Databases</th>
-                  <td>AWS S3 (SDK v3, multer-s3; fundamentals to intermediate), Docker, Docker Compose, multi-stage builds, Kubernetes (Deployments, NodePort, readiness probes), PostgreSQL, MongoDB (Mongoose), Git</td>
+                  <td>Render, AWS S3 (SDK v3, multer-s3), Redis, BullMQ, Docker, Docker Compose, Kubernetes (Deployments, HPA, readiness probes, CronJob), OpenTelemetry, Prometheus, GitHub Actions, PostgreSQL, MongoDB (Mongoose), Git</td>
                 </tr>
               </tbody>
             </table>
