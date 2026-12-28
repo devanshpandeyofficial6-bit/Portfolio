@@ -313,20 +313,20 @@
           </div>
 
           <div class="band-content">
-            <!-- Project 01: Mol Bhaav -->
+            <!-- Project 01: U-decide -->
             <article class="proj-row reveal">
               <div class="proj-index" data-parallax="0.012">01</div>
               <div class="proj-main">
                 <div class="proj-top">
                   <div>
-                    <h3>Mol Bhaav</h3>
-                    <p class="proj-subtitle">Classifieds marketplace with in-chat bargaining</p>
+                    <h3>U-decide</h3>
+                    <p class="proj-subtitle">Microservices marketplace with EIP-712 blockchain settlement, AI pricing &amp; fraud detection</p>
                   </div>
-                  <span class="proj-meta">Formerly TAGG &amp; Mercato</span>
+                  <span class="proj-meta">v4 Live &middot; Formerly Mol Bhaav / TAGG</span>
                 </div>
 
-                <!-- 3D Interactive Storyboard Reel: Mol Bhaav -->
-                <div class="reel-stage" data-reel="molbhaav">
+                <!-- 3D Interactive Storyboard Reel: U-decide -->
+                <div class="reel-stage" data-reel="udecide">
                   <div class="reel-viewport" data-tilt-stage>
                     <div class="reel-3d-inner">
                       <!-- Scene 1: Seller Lists Item -->
@@ -366,13 +366,13 @@
                             <rect x="136" y="114" width="84" height="24" rx="12" fill="#1b3b6f" />
                             <text x="178" y="130" text-anchor="middle" class="r-pill">LISTED</text>
                           </g>
-                          <!-- Upload S3 sparkle chip -->
-                          <g class="chip-float" transform="translate(460, 22)">
-                            <rect x="0" y="0" width="96" height="24" rx="12" fill="#1b3b6f" />
-                            <text x="48" y="15.5" text-anchor="middle" class="r-pill">AWS S3 Upload</text>
+                          <!-- Upload pipeline chip -->
+                          <g class="chip-float" transform="translate(454, 22)">
+                            <rect x="0" y="0" width="108" height="24" rx="12" fill="#1b3b6f" />
+                            <text x="54" y="15.5" text-anchor="middle" class="r-pill">WebP &middot; Redis &middot; S3</text>
                           </g>
                         </svg>
-                        <div class="reel-caption"><strong>01 / List</strong> &mdash; Seller uploads photos streamed to AWS S3 and posts a listing at &#8377;5,000.</div>
+                        <div class="reel-caption"><strong>01 / List</strong> &mdash; Seller uploads photos processed to WebP via BullMQ + Sharp (Cloudinary / AWS S3) and posts a listing at &#8377;5,000.</div>
                       </div>
 
                       <!-- Scene 2: Buyer & Seller Bargain in Chat -->
@@ -501,14 +501,65 @@
                 </div>
 
                 <p class="proj-desc">
-                  Three-microservice platform (User, Listing, Chat) with isolated PostgreSQL and MongoDB databases, Docker Compose, Nginx SPA routing, and Kubernetes manifests.
+                  Production-hardened three-microservice marketplace (User, Listing, Chat) pairing <strong>gasless EIP-712 blockchain settlement</strong>, an <strong>AI listing assistant &amp; smart bargain hints</strong>, and <strong>real-time fraud/scam detection</strong> with Kubernetes autoscaling and full OpenTelemetry/Prometheus observability.
                 </p>
 
+                <div class="proj-matrix-wrap">
+                  <table class="proj-matrix" aria-label="U-decide features and parallel tech stack">
+                    <thead>
+                      <tr>
+                        <th class="col-feat">Feature</th>
+                        <th class="col-what">Implementation</th>
+                        <th class="col-stack">Tech Stack</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="feat-name">Gasless Blockchain Settlement</td>
+                        <td>Off-chain EIP-712 signed seller offers and atomic multi-seller <code>payBatch()</code> checkout (max 20/tx) with replay (<code>usedNonces</code>), double-sell (<code>settledListings</code>), low-<em>s</em> ECDSA, reentrancy guards &amp; event indexer.</td>
+                        <td class="feat-stack">Solidity 0.8.24, Ethers.js v6, EIP-712, Base Sepolia / Polygon Amoy, MockUSDC, MetaMask</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">AI Listing Assistant</td>
+                        <td>Photo upload auto-generates title, category, description, and fair INR price band from live DB medians with rule-based fallback.</td>
+                        <td class="feat-stack">Gemini Vision API, Sharp, PostgreSQL (<code>percentile_cont</code>), Circuit Breaker</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Fraud &amp; Scam Detection</td>
+                        <td>Real-time chat guard flags OTP, QR, UPI, advance-deposit &amp; off-platform scams; listing guard normalizes Unicode/homoglyphs, detects duplicate images via perceptual hash distance, and verifies photo-to-listing match.</td>
+                        <td class="feat-stack"><code>scamGuard.js</code>, <code>listingGuard.js</code>, Sharp pHash, Gemini Vision verify, MongoDB</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Smart Search &amp; Bargain Suggestions</td>
+                        <td>Natural-language query parsing (budget tokens, category filters, stop-word cleanup) plus live offer hints inside buyer&ndash;seller negotiation threads.</td>
+                        <td class="feat-stack"><code>smartSearch.js</code>, MongoDB Chat Service, Redis cache, HTTP idempotency</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Media Pipeline &amp; Optional Fiat Pay</td>
+                        <td>Async WebP conversion and compression (with inline fallback), cloud asset storage, and optional fiat checkout charging the agreed offer.</td>
+                        <td class="feat-stack">BullMQ, Redis 7 (AOF), Sharp, AWS S3 (SDK v3), Cloudinary, Stripe (optional)</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Microservices &amp; Security</td>
+                        <td>DB-per-service isolation across <code>user</code>, <code>listing</code> &amp; <code>chat</code> services with Argon2id hashing, HttpOnly cookies + Bearer fallback, RBAC, distributed rate limits &amp; <code>CLOSED/OPEN/HALF_OPEN</code> circuit breakers.</td>
+                        <td class="feat-stack">Node.js, Express, PostgreSQL 16, MongoDB 7, Redis 7, Argon2id, JWT, Nginx (Brotli)</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Kubernetes, CI/CD &amp; Observability</td>
+                        <td>Multi-stage Dockerfiles, Compose stack, K8s deployments with CPU HPA (2&ndash;8 pods at 70%), backup CronJobs, distributed tracing, metric alerts &amp; integration tests.</td>
+                        <td class="feat-stack">Kubernetes (HPA, CronJobs), Docker, OpenTelemetry, Prometheus, GitHub Actions, Render</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
                 <div class="proj-footer">
-                  <button type="button" class="link-arrow" data-case="molbhaav">Read case study <span aria-hidden="true">&rarr;</span></button>
+                  <button type="button" class="link-arrow" data-case="udecide">Read case study <span aria-hidden="true">&rarr;</span></button>
                   <div class="proj-links">
-                    <a href="https://github.com/anshhh14/MOL-BHAAV" target="_blank" rel="noopener">Team repository</a>
-                    <a href="https://github.com/devanshpandeyofficial6-bit/tagg-microservices" target="_blank" rel="noopener">v1 repository</a>
+                    <a href="https://udecide-frontend.onrender.com" target="_blank" rel="noopener">Live App &nearr;</a>
+                    <a href="https://github.com/devanshpandeyofficial6-bit/u-decide" target="_blank" rel="noopener">u-decide repo</a>
+                    <a href="https://github.com/anshhh14/MOL-BHAAV" target="_blank" rel="noopener">Team (Mol Bhaav)</a>
+                    <a href="https://github.com/devanshpandeyofficial6-bit/tagg-microservices" target="_blank" rel="noopener">v1 (TAGG)</a>
                   </div>
                 </div>
               </div>
@@ -521,9 +572,9 @@
                 <div class="proj-top">
                   <div>
                     <h3>SUNWAI</h3>
-                    <p class="proj-subtitle">Civic issue reporting and accountability platform</p>
+                    <p class="proj-subtitle">AI civic grievance, smart triage &amp; accountability platform</p>
                   </div>
-                  <span class="proj-meta">Hackathon &middot; Team Git Bash</span>
+                  <span class="proj-meta">Live on Render &amp; Railway</span>
                 </div>
 
                 <!-- 3D Interactive Storyboard Reel: SUNWAI -->
@@ -673,12 +724,58 @@
                 </div>
 
                 <p class="proj-desc">
-                  Photo-first reporting system removing login friction while preventing silent closures through spatial clustering, SLA escalation, and citizen-verified sign-off.
+                  Bilingual (EN / &#2361;&#2367;&#2306;&#2342;&#2368;) civic grievance and accountability platform combining <strong>cloud-first AI vision &amp; handwritten OCR</strong>, <strong>all-India ward geofencing</strong>, and <strong>privacy-safe Verhoeff verification</strong> with citizen-confirmed closures across Render and Railway.
                 </p>
+
+                <div class="proj-matrix-wrap">
+                  <table class="proj-matrix" aria-label="SUNWAI features and parallel tech stack">
+                    <thead>
+                      <tr>
+                        <th class="col-feat">Feature</th>
+                        <th class="col-what">Implementation</th>
+                        <th class="col-stack">Tech Stack</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="feat-name">Hybrid AI Vision &amp; Rejection</td>
+                        <td>Cloud-first photo triage classifies civic issues, rejects non-civic uploads (IDs, notebooks, letters), and falls back offline to a warm local zero-shot classifier (~0.5&ndash;1.5s CPU).</td>
+                        <td class="feat-stack">Gemini <code>3.5-flash-lite</code>, CLIP (<code>ViT-B/32</code>), PyTorch, HuggingFace Transformers</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Handwritten Letter OCR &amp; i18n</td>
+                        <td>Reads handwritten English/Hindi complaint letters, corrects EXIF orientation, translates content, and auto-populates grievance forms with live bilingual UI.</td>
+                        <td class="feat-stack">Gemini Vision, TrOCR, EasyOCR, OpenCV, Pillow, EN / &#2361;&#2367;&#2306;&#2342;&#2368; i18n</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Geofencing &amp; Live Civic News</td>
+                        <td>All-India search, reverse geocoding, ward boundary polygons (500 m fallback), 50 m duplicate clustering with upvoting, and permission-based locality headlines.</td>
+                        <td class="feat-stack">OpenStreetMap Overpass, Nominatim, Leaflet.js, Google News RSS</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Privacy-Safe Verification</td>
+                        <td>Anti-spam identity check via Verhoeff checksum storing only an HMAC-SHA256 hash and masked last 4 digits (zero raw Aadhaar storage); public badge only.</td>
+                        <td class="feat-stack">Verhoeff checksum (<code>lib/security.js</code>), HMAC-SHA256, <code>node:sqlite</code></td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Trust Loop &amp; Explainer Film</td>
+                        <td>Before/after citizen photo confirmation before closing tickets (disputed fixes reopen), ward dispatch views, PDF export, and a 16:9 hand-drawn explainer film.</td>
+                        <td class="feat-stack">HTTP 206 byte-range MP4, Python art/video pipeline, Leaflet maps</td>
+                      </tr>
+                      <tr>
+                        <td class="feat-name">Scaling, Security &amp; Reliability</td>
+                        <td>Horizontal CPU worker clustering, persistent SQLite job queue with retries/backoff, Argon2id, HttpOnly/Secure cookies, CSRF, ward RBAC, gzip backups &amp; 15/15 passing tests.</td>
+                        <td class="feat-stack">Node.js 24 (<code>cluster</code>, <code>node:sqlite</code>), Argon2id, Redis-ready LRU, OpenTelemetry, Prometheus, Docker, Render &amp; Railway</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
 
                 <div class="proj-footer">
                   <button type="button" class="link-arrow" data-case="sunwai">Read case study <span aria-hidden="true">&rarr;</span></button>
                   <div class="proj-links">
+                    <a href="https://sunwai-civic-portal.onrender.com" target="_blank" rel="noopener">Live (Render) &nearr;</a>
+                    <a href="https://sunwai-web-production.up.railway.app" target="_blank" rel="noopener">Live (Railway) &nearr;</a>
                     <a href="https://github.com/devanshpandeyofficial6-bit/SUNWAI-civic_problems" target="_blank" rel="noopener">GitHub repository</a>
                   </div>
                 </div>
@@ -710,12 +807,12 @@
                   <td>C++, Java, Python (Data Structures and Algorithms in progress), C, JavaScript, SQL</td>
                 </tr>
                 <tr class="reveal" style="--i: 2">
-                  <th>Web &amp; Architecture</th>
-                  <td>React 19, React Router v7, Next.js, Vite, Tailwind CSS, Node.js, Express.js, REST APIs, microservices, JWT, bcrypt, Stripe, Nginx</td>
+                  <th>Web, AI &amp; Web3</th>
+                  <td>React 19, React Router v7, Next.js, Vite, Tailwind CSS, Node.js 24, Express.js, REST APIs, microservices, Solidity 0.8.24, Ethers.js v6, EIP-712 (Base Sepolia / Polygon Amoy), Gemini Vision API, CLIP, TrOCR, EasyOCR, OpenCV, fraud/scam detection, perceptual image hashing, Argon2id, JWT, CSRF, Stripe, Nginx (Brotli)</td>
                 </tr>
                 <tr class="reveal" style="--i: 3">
                   <th>Cloud, DevOps &amp; Databases</th>
-                  <td>AWS S3 (SDK v3, multer-s3; fundamentals to intermediate), Docker, Docker Compose, multi-stage builds, Kubernetes (Deployments, NodePort, readiness probes), PostgreSQL, MongoDB (Mongoose), Git</td>
+                  <td>AWS S3 (SDK v3, multer-s3), Cloudinary, Redis 7, BullMQ, Sharp, Docker, Docker Compose, Kubernetes (HPA, CronJobs, probes), OpenTelemetry, Prometheus, GitHub Actions, Render, Railway, PostgreSQL 16, MongoDB 7, SQLite (<code>node:sqlite</code>), Git</td>
                 </tr>
               </tbody>
             </table>

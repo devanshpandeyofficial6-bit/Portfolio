@@ -974,11 +974,81 @@ button { background: none; border: none; cursor: pointer; }
 }
 
 .proj-desc {
-  max-width: 650px;
+  max-width: 720px;
   font-size: 0.93rem;
   line-height: 1.72;
   color: var(--text);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
+}
+
+/* ── Editorial Feature-to-Stack Matrix ── */
+.proj-matrix-wrap {
+  margin: 4px 0 22px;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  overflow-x: auto;
+}
+
+.proj-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.proj-matrix thead th {
+  text-align: left;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 10px 14px 10px 0;
+  border-bottom: 1px solid var(--rule-strong);
+  background: var(--bg-subtle);
+}
+
+.proj-matrix thead th:first-child { padding-left: 10px; }
+.proj-matrix thead th:last-child { padding-right: 10px; }
+
+.proj-matrix .col-feat { width: 22%; }
+.proj-matrix .col-what { width: 47%; }
+.proj-matrix .col-stack { width: 31%; }
+
+.proj-matrix tbody tr {
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.18s ease;
+}
+
+.proj-matrix tbody tr:last-child { border-bottom: none; }
+.proj-matrix tbody tr:hover { background: var(--accent-soft); }
+
+.proj-matrix td {
+  vertical-align: top;
+  padding: 10px 14px 10px 0;
+  color: var(--text);
+}
+
+.proj-matrix td.feat-name {
+  padding-left: 10px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.proj-matrix td.feat-stack {
+  padding-right: 10px;
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.79rem;
+}
+
+.proj-matrix code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--ink);
+  background: var(--bg-subtle);
+  padding: 1px 4px;
+  border-radius: 3px;
 }
 
 .proj-footer {
@@ -1344,6 +1414,11 @@ button { background: none; border: none; cursor: pointer; }
 
   .spec-table th { display: block; width: auto; padding: 16px 0 4px; }
   .spec-table td { display: block; padding: 0 0 16px; }
+  .proj-matrix thead { display: none; }
+  .proj-matrix tbody tr { display: block; padding: 10px 10px; }
+  .proj-matrix td { display: block; padding: 2px 0; }
+  .proj-matrix td.feat-name { padding-left: 0; font-size: 0.85rem; }
+  .proj-matrix td.feat-stack { padding-right: 0; margin-top: 3px; }
 }
 
 @media (max-width: 760px) {
